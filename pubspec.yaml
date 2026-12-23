@@ -1,0 +1,78 @@
+name: smart_multi_energy_route_finder
+description: Smart Multi-Energy Route Finder app for EV, CNG, LNG and Hydrogen vehicles in India.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # UI / theme / branding
+  flutter_svg: ^2.3.0
+  lottie: ^3.3.3
+  smooth_page_indicator: ^2.0.1
+
+  # State management
+  provider: ^6.1.5+1
+
+  # Local preferences
+  shared_preferences: ^2.5.5
+
+  # SQLite local storage with web support
+  sqflite: ^2.4.2
+  sqflite_common_ffi_web: ^1.1.1
+  path: ^1.9.1
+
+  # Maps, location and route drawing
+  # Mappls native SDK renders the APK map; REST APIs handle search/routing/stations.
+  mappls_gl: ^2.0.5
+  # Kept only for backwards-compatible utility imports in older screens.
+  flutter_map: ^8.3.0
+  latlong2: ^0.9.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+
+  # API calls and environment variables
+  http: ^1.6.0
+  flutter_dotenv: ^6.0.1
+
+  # Utility
+  intl: ^0.20.2
+  url_launcher: ^6.3.2
+  flutter_tts: ^4.2.3
+  flutter_local_notifications: ^17.2.4
+  cached_network_image: ^3.4.1
+  feedback: ^3.2.0
+  share_plus: ^11.1.0
+  cross_file: ^0.3.4+2
+
+  # Optional Firebase app initialization support
+  firebase_core: ^4.9.0
+  cloud_firestore: ^6.4.1
+  firebase_auth: ^6.1.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/images/
+    - assets/admin/routevolt_systems.json
+    - assets/admin/routevolt_countries.json
+    - assets/admin/routevolt_india_regions.json
+    - assets/lottie/debugging_screen.json
